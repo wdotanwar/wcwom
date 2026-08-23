@@ -1,0 +1,6 @@
+{
+  "name": "WorkCircle Women UK",
+  "description": "Empowering migrant and South Asian women in the UK to find suitable local work with trusted employers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
