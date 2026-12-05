@@ -4,6 +4,9 @@ import './globals.css'; // Global styles
 export const metadata: Metadata = {
   title: 'Work Circle Women',
   description: 'Calm Job Fitting & Safety Directory',
+  icons: {
+    icon: '/wcw_logo.png',
+  },
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {

@@ -290,9 +290,11 @@ export const ReportScreen: React.FC<ReportScreenProps> = ({
           <div className="flex-1 flex items-center justify-between gap-1 h-12 bg-rose-50/40 p-3 rounded-2xl border border-rose-100 overflow-hidden">
             {Array.from({ length: 48 }).map((_, i) => {
               // Create dynamic wave heights for audio/ATS style equalizer
-              const heightPct = Math.min(
-                100,
-                Math.max(25, Math.sin(i * 0.45) * 40 + 60 + (i < 38 ? 10 : -30))
+              const heightPct = Math.round(
+                Math.min(
+                  100,
+                  Math.max(25, Math.sin(i * 0.45) * 40 + 60 + (i < 38 ? 10 : -30))
+                )
               );
               const isFilled = i < 38; // Proportional fill
 
